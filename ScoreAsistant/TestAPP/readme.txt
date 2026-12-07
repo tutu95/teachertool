@@ -1,0 +1,1 @@
+a.txt 1.txt·ÅÔÚG:\111\build-TestAPP-Desktop_Qt_5_14_2_MinGW_64_bit-Debug\debug\ÏÂ

@@ -1,0 +1,19 @@
+https://api.eol.cn/gkcx/api/?page=1&province_id=%d&size=20&uri=apidata/api/gk/score/proprovince&year=%d
+
+https://api.eol.cn/gkcx/api/?page=1&province_id=51&size=20&uri=apidata/api/gk/score/proprovince&year=2023
+
+
+https://api.eol.cn/web/api/?&uri=apidata/api/gk/score/province&year=2024
+
+
+
+【https://api.eol.cn/web/api/?local_batch_id=7&local_type_id=2&local_province_id=51&page=1&size=20&spname=&uri=apidata/api/gkv3/plan/school&year=2023&school_id=109】
+【https://api.eol.cn/web/api/?&uri=apidata/api/gk/score/province&year=2024&size=20&school_id=109&local_type_id=2】
+remark":"包含专业：社会学、汉语言文学、旅游管理、哲学、国际经济与贸易、金融学、经济学、金融工程、法学、艺术史论 10个专业，local_batch_id":"7"在API成绩页面中10个
+用local_batch_id":"7"把上面的JSON联系起来
+
+https://api.eol.cn/web/api/?&spname=&uri=apidata/api/gk/score/province&year=2023&size=20&school_id=108&local_type_id=2
+https://api.eol.cn/web/api/?local_batch_id=7&local_type_id=2&local_province_id=51&page=1&size=20&spname=&uri=apidata/api/gkv3/plan/school&year=2023&school_id=108
+school_id=108 year=2023
+汉语言文学、汉语国际教育、档案学、历史学、新闻学、广播电视学、广告学、英语、社会学、哲学、英日、法语、法学、知识产权、行政管理、人力资源管理、金融学、工商管理、旅游管理、会展经济与管理 20个
+"local_batch_id":"7" 20个    两张JSON就能联系起来
