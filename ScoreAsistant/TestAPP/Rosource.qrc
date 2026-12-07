@@ -1,0 +1,19 @@
+<RCC>
+    <qresource prefix="/">
+        <file>1.txt</file>
+        <file>a.txt</file>
+        <file>build.png</file>
+        <file>class.png</file>
+        <file>del.png</file>
+        <file>del1.png</file>
+        <file>load.png</file>
+        <file>save.png</file>
+        <file>School.png</file>
+        <file>school1.png</file>
+        <file>backup-1.bak</file>
+        <file>backup-a.bak</file>
+        <file>export.png</file>
+        <file>importbat.png</file>
+        <file>secret-guid.xml</file>
+    </qresource>
+</RCC>
