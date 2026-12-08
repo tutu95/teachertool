@@ -61,3 +61,54 @@
 ## 许可
 
 个人学习项目 如要引用随便用 **粗体** 
+
+
+Some folks are born for the Great Wall.
+有些人为长城而生
+The Wall is ten million meters long.
+这墙有10000000米
+When the Great collapsed, a hole showed.
+当伟大崩溃时，一个洞出现了
+Lord, my blood and flesh become bricks.
+主啊我的血肉就成为了砖块
+I'm a man, I'm a human.
+我是人，我是人类
+My body isn't a consumable.
+我的身体不是消耗品
+I'm a man, I'm a human.
+我是人，我是人类
+My destiny shouldn't be a fable.
+我的命运不该是寓言
+Some folks are born to own a wealth of egg.
+有些人生来就拥有大量的鸡蛋
+Hoo, was the fried rice a great grace?
+呼，炒饭是伟大的恩赐？
+When the rice and pickles become a couple.
+当这饭和泡菜凑成一对
+Lord, Does “the master of future” eat so cheap?
+主啊，未来的主人吃的如此寒酸？
+I'm a human, I'm a Sichuanese.
+我是人，我是四川人
+What does Sichuan cuisine taste like?
+川菜到底是什么滋味？
+I'm a man, I'm a human
+我是人，我是人类.
+The egg fried rice that I did enough.
+蛋炒饭我吃够了
+Some folks are Han and descent on the land.
+有些人是汉族出生在这儿
+The duty thrown to you building wow.
+建设的责任和义务就丢给你
+We had thought that we enjoyed benefits too.
+我们还想着我们享有的利益.
+Lord, the contract isn't balance absolutely.
+主啊，这份契约绝对不公平
+I'm a man, I'm a human.
+我是人，我是人类
+I'm not willing to be borne heavy.
+我不愿意担这重量
+I'm a man, I'm a human. 
+我是人，我是人类
+In the world labores of Han more more more.
+在这世界上的汉族劳力会更多更多更多
+
