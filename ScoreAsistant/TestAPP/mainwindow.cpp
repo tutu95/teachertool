@@ -3947,7 +3947,7 @@ QVector<int> MainWindow::PhaseImgWidth(QImage TargetImg, QVector<int> &iWidth, Q
     int iWord = 0;
     
      topY=PhaseImgHeight(TargetImg, iHeight,iWidth, i);
-    for(x=0;x<TargetImg.width();x++)
+    for(x=iWidth[i];x<TargetImg.width();x++)
     {
            iCountColSpace=0;
            if(qGray(TargetImg.pixel(x,y))<128)
@@ -3957,7 +3957,7 @@ QVector<int> MainWindow::PhaseImgWidth(QImage TargetImg, QVector<int> &iWidth, Q
                bFirst=false;bRestart=true;}
           }
        
-       for(y=iHeight[i];y<TargetImg.height();y++)
+       for(y=0;y<TargetImg.height();y++)
        {      
            if(bRestart==true&&iCountColSpace==iHeight[iWord])
            {
