@@ -1,4 +1,7 @@
 # teachertool
+
+The App is a simple project. It has several features: it can sort students' scores (and even their average scores), sort the school or grade's ascent and display score trends, show high and low scores rising and falling, add a student's school, class, and name as input, output the data, and remember scores. It can also display various trend charts and use virtual scores for comparison. The crawling feature is able to acquire a section of countable scores to match the corresponding school. The feature can use crawled photos, and an HTML page can be created. It uses QQ (a Chinese software) to arrange homework and exam scores and post them to students' parents' phones. The photo uses a little AI skill (not DeepSeek, if that applies). The data source of the App is all text.
+
 不是很优秀的代码 帮助老师了解学生成绩和分数发送
 # ScoreAssistant（查分助手）
 
